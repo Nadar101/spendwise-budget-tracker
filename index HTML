@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>SpendWise</h1>
+        <p>Manage your money wisely!</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <h2>My Budget Tracker</h2>
+            <p>Total Budget: $<span id="budget">1000</span></p>
+            <p>Total Expenses: $<span id="total">0</span></p>
+            <p>Remaining Balance: $<span id="remaining">1000</span></p>
+        </section>
+
+        <section class="form-section">
+            <h2>Add an Expense</h2>
+            <form id="expenseForm">
+                <input type="text" id="name" placeholder="Expense name" required>
+                <input type="number" id="amount" placeholder="Amount" min="0.01" step="0.01" required>
+                <select id="category" required>
+                    <option value="">Select category</option>
+                    <option>Food</option>
+                    <option>Transport</option>
+                    <option>Rent</option>
+                    <option>Entertainment</option>
+                    <option>Other</option>
+                </select>
+                <input type="date" id="date" required>
+                <button type="submit">Add Expense</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Expense History</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="expenseList"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>SpendWise Budget Tracker | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
